@@ -1,0 +1,44 @@
+[
+  {
+    "id": "kb-001",
+    "title": "Billing Cycle and Invoice Dates",
+    "content": "Invoices are generated on the 1st of each month and are due within 14 days. Customers on annual plans are billed once per year on their signup anniversary. If a payment fails, we retry automatically on day 3 and day 7 before suspending the account on day 10. Customers can update payment methods anytime from Account Settings > Billing."
+  },
+  {
+    "id": "kb-002",
+    "title": "Refund Policy",
+    "content": "Refunds are available within 30 days of purchase for annual plans and within 7 days for monthly plans. Refunds are processed to the original payment method and typically appear within 5-10 business days. Partial-period refunds are not offered for monthly plans after the 7-day window. Enterprise contracts follow custom terms defined in the signed agreement."
+  },
+  {
+    "id": "kb-003",
+    "title": "Password Reset and Account Lockout",
+    "content": "Customers can reset their password via the 'Forgot Password' link, which sends a reset email valid for 1 hour. After 5 failed login attempts, accounts are locked for 15 minutes as a security measure. If a customer reports they never received the reset email, check spam folder guidance first, then verify the email on file matches before manually triggering a resend."
+  },
+  {
+    "id": "kb-004",
+    "title": "API Rate Limits",
+    "content": "Free tier accounts are limited to 100 API requests per minute. Pro tier accounts get 1,000 requests per minute. Enterprise accounts have custom limits negotiated per contract. Rate limit responses return HTTP 429 with a Retry-After header. Sustained rate limit violations may result in temporary API key suspension; repeated violations should be escalated to the Platform team."
+  },
+  {
+    "id": "kb-005",
+    "title": "Data Export and Account Deletion",
+    "content": "Customers can export all account data in JSON or CSV format from Settings > Privacy > Export Data. Full exports typically complete within 24 hours and a download link is emailed when ready. Account deletion requests are processed within 30 days per our data retention policy, and are irreversible after the 30-day grace period. Deletion requests involving disputed charges should be escalated to Billing before processing.",
+    "metadata": {"escalation_required": true}
+  },
+  {
+    "id": "kb-006",
+    "title": "Outage Communication Protocol",
+    "content": "During a confirmed service outage, the status page (status.example.com) is updated within 15 minutes of detection. Support agents should not speculate on root cause or resolution time beyond what is posted on the status page. Customers asking about SLA credits during an active outage should be told credits are calculated automatically post-incident and escalated only if the customer disputes the automatic calculation."
+  },
+  {
+    "id": "kb-007",
+    "title": "Plan Upgrades and Downgrades",
+    "content": "Upgrades take effect immediately with prorated billing for the remainder of the cycle. Downgrades take effect at the start of the next billing cycle to avoid mid-cycle feature loss. Customers cannot downgrade below their current data usage tier; this requires either deleting data first or escalation to account management for a manual override."
+  },
+  {
+    "id": "kb-008",
+    "title": "Two-Factor Authentication Issues",
+    "content": "If a customer has lost access to their 2FA device, they can use one of their 10 backup codes generated at setup. If backup codes are also lost, identity must be verified through a secondary method (government ID upload) before support can manually disable 2FA. This always requires escalation to the Security team and cannot be resolved by Tier 1 support.",
+    "metadata": {"escalation_required": true}
+  }
+]
